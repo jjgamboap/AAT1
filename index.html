@@ -1,0 +1,407 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Blog - Best IT</title>
+
+    <style>
+        html {
+            scroll-behavior: smooth;
+            font-family: 'Courier New', Courier, monospace;
+        }
+
+        body, h1 {
+            margin: 0;
+        }
+
+        nav {
+            position: fixed;
+            top: 5px;
+            right: 5px;
+            background: transparent;
+            padding: 5px 10px;
+        }
+
+        .container {
+            height: 100vh;
+            width: 100%;
+        }
+
+        .left-container {
+            width: 75%;
+            height: 100vh;
+            float: left;
+            background: white;
+        }
+
+        .right-container {
+            width: 25%;
+            height: 100vh;
+            float: right;
+            background: white;
+        }
+
+        .slide {
+            height: 100%;
+            background: var(--color, white);
+        }
+
+        .element-1 {
+ 			position: fixed;
+			right: 0;
+			top: 50px;
+            width: 100%;
+        }
+
+		.element-2 {
+			position: fixed;
+			right: 0;
+			top: 350px;
+            width: 100%;
+		}
+
+		.element-3 {
+			position: fixed;
+			right: 0;
+			top: 650px;
+            width: 100%;
+		}
+
+        .video-container {
+            position: relative;
+            width: 16%; /* or a specific max-width like 800px */
+            padding-bottom: 56.25%;
+            height: 0;
+            overflow: hidden;
+        }
+
+        .video-container iframe {
+            position: absolute;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+        }
+
+
+        .video-container iframe {
+            width: 100%;
+            aspect-ratio: 16 / 9;
+            height: auto;        
+        }
+
+        .image-container {
+            border-radius: 20px 20px 0px 0px;
+        }
+
+        /* Small devices (portrait tablets and large phones, 576px and up) */
+        @media (min-width: 50px) and (max-width: 576px) {
+            .left-container {
+                width: 100% !important;
+                height: 100vh !important;
+            }
+
+            .right-container {
+                display: none !important;
+            }
+        }
+
+        /* Medium devices (landscape tablets, 768px and up) */
+        @media (min-width: 577px) and (max-width: 768px) {
+            .left-container {
+                width: 100% !important;
+                height: 100vh !important;
+            }
+
+            .right-container {
+                display: none !important;
+            }
+        }
+
+        /* Large devices (landscape desktops, 769px and up) */
+        @media only screen and (min-width: 769px) {
+            .left-container {
+                width: 75% !important;
+                height: 100vh !important;
+            }
+
+            .right-container {
+                display: block !important;
+            }
+
+            .element-1 {
+                width: 25% !important;
+            }
+
+            .element-2 {
+                width: 25% !important;
+            }
+
+            .element-3 {
+                width: 25% !important;
+            }
+        }
+
+        /* Extra large devices (large laptops and desktops, 1200px and up) */
+        @media only screen and (min-width: 1200px) {
+            .left-container {
+                width: 75% !important;
+                height: 100vh !important;
+            }
+
+            .right-container {
+                display: block !important;
+            }
+        }
+
+        /* Extra Extra large devices (large desktops, 1400px and up) */
+		@media only screen and (min-width: 1400px) {
+            .left-container {
+                width: 75% !important;
+                height: 100vh !important;
+            }
+
+            .right-container {
+                display: block !important;
+            }
+		}
+
+
+        article {
+            width: 30%;
+            background-color: white;
+            padding: 0px 5px 0px 5px;
+        }
+
+        article div, a, p, h3 {
+            background-color: white;
+        }
+
+        article a {
+            text-decoration: none;
+            color: black;
+        }
+
+    </style>
+</head>
+<body>
+    <nav>
+        <a href="#slide-1"><strong>IA</strong></a> ·
+        <a href="#slide-2"><strong>Hardware</strong></a> ·
+        <a href="#slide-3"><strong>Software</strong></a>
+    </nav>
+
+    <div class="container">
+        <!-- <h1>kalshdklahsldkhsalk</h1> -->
+        <div class="left-container">
+            <section class="slide" id="slide-1">
+                <h1>Inteligencia Artificial</h1>
+                <hr>
+                <article style="float: left;">
+                    <div>
+                        <a>
+                            <img
+                                loading="lazy"
+                                decoding="async"
+                                src="https://media.licdn.com/dms/image/v2/D4E12AQF8z3-ik9hnKg/article-inline_image-shrink_1000_1488/B4EZtaKnieJwAY-/0/1766744296849?e=2147483647&amp;v=beta&amp;t=6kAQxiQ8HGx_cExxR8KlunRpEJDlRINSEs-aitZqj2o"
+                                width="100%" height="100%" class="image-container"
+                            >
+                        </a>
+                    </div>
+                    <h3>
+                        <a href="https://blogdeinteligenciaartificial.com/chatgpt-diagnostico-el-dolor-de-un-nino-17-medicos-durante-3-anos-no-pudieron/">Ada Lovelace</a>
+                    </h3>
+                    <p>Noticias de IA</p>
+                    <div>
+                        <div>
+                            <ul>
+                                <li>Época: Proto-computación (siglo XIX, 1840s).</li>
+                                <br>
+                                <li>ntorno clave: University of London.</li>
+                                <br>
+                                <li>Clave histórica: Anticipó la programación y la computación simbólica mucho antes de que existieran los ordenadores. Diseñó y ejecutó los primeros algoritmos en la máquina de Charles Babbage.</li>
+                            </ul>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="float: left;">
+                    <div>
+                        <a href="https://blogdeinteligenciaartificial.com/chatgpt-diagnostico-el-dolor-de-un-nino-17-medicos-durante-3-anos-no-pudieron/" target="_blank">
+                            <img
+                                loading="lazy"
+                                decoding="async"
+                                src="https://blogdeinteligenciaartificial.com/wp-content/uploads/2023/09/ChatGPT-diagnostico-medico-400x250.jpg"
+                                alt="ChatGPT diagnosticó el dolor de un niño. 17 médicos durante 3 años no pudieron"
+                                srcset="https://blogdeinteligenciaartificial.com/wp-content/uploads/2023/09/ChatGPT-diagnostico-medico.jpg 479w, https://blogdeinteligenciaartificial.com/wp-content/uploads/2023/09/ChatGPT-diagnostico-medico-400x250.jpg 480w "
+                                width="100%" height="100%" class="image-container"
+                            >
+                        </a>
+                    </div>
+                    <h3>
+                        <a href="https://blogdeinteligenciaartificial.com/chatgpt-diagnostico-el-dolor-de-un-nino-17-medicos-durante-3-anos-no-pudieron/" target="_blank">ChatGPT diagnosticó el dolor de un niño. 17 médicos durante 3 años no pudieron</a>
+                    </h3>
+                    <p>
+                        <a href="https://blogdeinteligenciaartificial.com/categorias/noticias-de-ia/" rel="tag" target="_blank">Noticias de IA</a>
+                    </p>
+                    <div>
+                        <div>
+                            <p>ChatGPT diagnosticó el dolor de un niño, quien sufrió durante 3 años de dolor crónico sin que 17 médicos pudieran encontrar la causa.</p>
+                        </div>
+                    </div>
+                </article>
+
+                <article style="float: left;">
+                    <div>
+                        <a href="https://www.nature.com/articles/d41586-023-04007-0" target="_blank">
+                            <img
+                                loading="lazy"
+                                decoding="async"
+                                src="https://media.nature.com/w1248/magazine-assets/d41586-023-04007-0/d41586-023-04007-0_26545086.jpg?as=webp"
+                                width="100%" height="100%" class="image-container"
+                            >
+                        </a>
+                    </div>
+                    <h3>
+                        <a href="https://www.nature.com/articles/d41586-023-04007-0" target="_blank">IA cuántica</a>
+                    </h3>
+                    <p>
+                        <a href="https://www.nature.com/articles/d41586-023-04007-0" rel="tag" target="_blank">Noticias de IA</a>
+                    </p>
+                    <div>
+                        <div>
+                            <p>La IA cuántica aún está en sus primeras etapas, pero ya está generando gran interés en el mundo tecnológico y de la investigación.</p>
+                            <p>Al combinar computación cuántica e IA, está pensada para resolver problemas demasiado complejos para la IA tradicional, como la optimización, el reconocimiento de patrones o el procesamiento masivo de datos.</p>
+                            <p>No es algo hipotético: es una realidad en crecimiento. Empresas como IBM y Google están invirtiendo fuertemente en IA cuántica, mostrando su potencial para transformar sectores como la salud, las finanzas y la logística.</p>
+                        </div>
+                    </div>
+                </article>
+            </section>
+
+            <section class="slide"id="slide-2">
+                <h1>Hardware</h1>
+                <hr>
+                <div style="width: 30%; float: left; text-align: left; padding-left: 5px; padding-right: 5px;">
+                    <img src="images/CPU.png" alt="CPU" width="100%">
+                </div>
+                <div style="width: 30%; float: left; text-align: left; padding-left: 5px; padding-right: 5px;">
+                    <img src="images/GPU.png" alt="GPU" width="100%">
+                </div>
+                <div style="width: 30%; float: left; text-align: left; padding-left: 5px; padding-right: 5px;">
+                    <img src="images/PC.png" alt="PC" width="100%">
+                </div>
+            </section>
+
+            <section class="slide" id="slide-3">
+                <h1>Software</h1>
+                <hr>
+                <h2 style="text-align: center;">Comparativa de Sistemas Operativos</h2>
+
+                <table border>
+                    <thead>
+                        <tr>
+                            <th>Sistema Operativo</th>
+                            <th>Características Clave</th>
+                            <th>Ventajas</th>
+                            <th>Desventajas</th>
+                        </tr>
+                    </thead>
+                    <tbody>
+                        <tr>
+                            <td>Windows</td>
+                            <td>Interfaz familiar, amplia compatibilidad de software y hardware.</td>
+                            <td>
+                                <ul>
+                                    <li>Estándar en gaming.</li>
+                                    <li>Mayor catálogo de software.</li>
+                                </ul>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>Vulnerable a malware.</li>
+                                    <li>Actualizaciones forzosas.</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>macOS</td>
+                            <td>Basado en Unix, ecosistema cerrado, diseño premium.</td>
+                            <td>
+                                <ul>
+                                    <li>Alta estabilidad y seguridad.</li>
+                                    <li>Excelente para diseño y video.</li>
+                                </ul>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>Hardware costoso.</li>
+                                    <li>Poca personalización.</li>
+                                </ul>
+                            </td>
+                        </tr>
+
+                        <tr>
+                            <td>Linux</td>
+                            <td>Código abierto, múltiples distribuciones (Ubuntu, Fedora).</td>
+                            <td>
+                                <ul>
+                                    <li>Gratuito y ligero.</li>
+                                    <li>Privacidad y control total.</li>
+                                </ul>
+                            </td>
+                            <td>
+                                <ul>
+                                    <li>Curva de aprendizaje alta.</li>
+                                    <li>Incompatibilidad con Adobe/Office.</li>
+                                </ul>
+                            </td>
+                        </tr>
+                    </tbody>
+                </table>
+            </section>
+        </div>
+        
+        <div class="right-container">
+            <aside>
+                <!-- <h1>Aside</h1> -->
+                <div class="video-container">
+                    <div class="element-1">
+                        <iframe
+                            src="https://www.youtube.com/embed/cmep2mdip3k?autoplay=1&mute=1" 
+                            title="Tutorial de inteligencia artificial para cualquier persona"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <div class="element-2">
+                        <iframe 
+                            src="https://www.youtube.com/embed/phyVVb01qYg?autoplay=1&mute=1"
+                            title="Windows 11 se ACTUALIZA y CAMBIA TODO ESTO (Noviembre 2025)"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+
+                    <div class="element-3">
+                        <iframe 
+                            src="https://www.youtube.com/embed/tfqrrgpgfsI?autoplay=1&mute=1"
+                            title="Este Software Encuentra Criptomonedas Perdidas"
+                            frameborder="0"
+                            allow="accelerometer; autoplay; clipboard-write; encrypted-media; gyroscope; picture-in-picture; web-share"
+                            referrerpolicy="strict-origin-when-cross-origin"
+                            allowfullscreen>
+                        </iframe>
+                    </div>
+                </div>
+            </aside>
+        </div>
+    </div>
+</body>
+</html>
